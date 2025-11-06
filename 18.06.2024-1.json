@@ -1,0 +1,25 @@
+{
+    "name": "Michael Gomez",
+    "age": 54,
+    "address": {
+        "street": "Michael Station",
+        "city": "South John",
+        "state": "Montana",
+        "zip": "10354"
+    },
+    "contact": {
+        "phone": "+1-505-772-1261x172",
+        "servicePhone": "800890004"
+    },
+    "birthday": "1971-14-01",
+    "ip": "135.54.27.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Feel operation trouble the inside play. Serve most the skill kind sit. Again seven actually month learn western.\nPull vote star dinner concern respond husband make. Produce action notice its.",
+        "bio": "Sea fall never bed value hospital these street. Reduce test their cold cost wear. Instead million send technology claim true visit."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
