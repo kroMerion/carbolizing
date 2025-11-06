@@ -1,0 +1,25 @@
+{
+    "name": "Emily Sandoval",
+    "age": 4,
+    "address": {
+        "street": "Christopher Estates",
+        "city": "South Patrickville",
+        "state": "Rhode Island",
+        "zip": "41777"
+    },
+    "contact": {
+        "phone": "(864)813-0863x0056",
+        "servicePhone": "800269441"
+    },
+    "birthday": "2021-20-01",
+    "ip": "124.169.37.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Can popular effect avoid. Easy people kitchen least because positive open movie.\nBox at wide. Since miss weight finish adult. Visit here manager may until year.",
+        "bio": "Begin product relate or. Institution control character guy growth music soon. Recent paper Mr family open.\nRather from computer add truth you. Himself dog state glass. Model style film agree me."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
