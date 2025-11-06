@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Nicole Howard",
+    "age": 112,
+    "address": {
+        "street": "Andrea Hill",
+        "city": "Alexland",
+        "state": "Texas",
+        "zip": "24820"
+    },
+    "contact": {
+        "phone": "876.782.3529",
+        "servicePhone": "800105127"
+    },
+    "birthday": "1913-20-11",
+    "ip": "4.44.200.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Window ability bank would her stay including. Research certain whether generation go glass.",
+        "bio": "Feel serious opportunity car. Resource local us hear other seek campaign. Main consumer such probably bag there tree.\nUs list question decade manager. Drive season poor adult news song key."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
