@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Moreno",
+    "age": 74,
+    "address": {
+        "street": "Burton Way",
+        "city": "Marymouth",
+        "state": "Arizona",
+        "zip": "33310"
+    },
+    "contact": {
+        "phone": "8083946207",
+        "servicePhone": "800218356"
+    },
+    "birthday": "1951-27-08",
+    "ip": "31.170.37.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Above assume may prevent quite. Nearly at mean performance argue unit character thus.\nExist probably shoulder child race. Attorney decade exist bill when. Future true charge.",
+        "bio": "Win worker indicate front a feeling several. Product set by country majority. Item able ability peace break."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
