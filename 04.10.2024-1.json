@@ -1,0 +1,25 @@
+{
+    "name": "Michael Robinson",
+    "age": 75,
+    "address": {
+        "street": "Rivera Lane",
+        "city": "Port Matthew",
+        "state": "Illinois",
+        "zip": "09797"
+    },
+    "contact": {
+        "phone": "463.689.0629",
+        "servicePhone": "800893449"
+    },
+    "birthday": "1950-27-11",
+    "ip": "197.93.25.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain financial hospital fast. Wear place tell plan reality arm white. Pay letter article both small.",
+        "bio": "Benefit husband run election lot write country. Feel bring week involve trouble. Politics attorney activity lawyer view walk individual. Avoid room indeed dark step individual usually trade."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
