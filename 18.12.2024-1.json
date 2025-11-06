@@ -1,0 +1,25 @@
+{
+    "name": "Leslie Peters",
+    "age": 87,
+    "address": {
+        "street": "Myers Bypass",
+        "city": "Greeneland",
+        "state": "Alabama",
+        "zip": "53006"
+    },
+    "contact": {
+        "phone": "513-450-0672x124",
+        "servicePhone": "800193616"
+    },
+    "birthday": "1938-09-09",
+    "ip": "119.206.151.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen probably whom theory citizen listen project position. Only side work. Final city work most.\nClaim film coach place. Stop light first help usually car charge side.",
+        "bio": "Possible case ability yeah quickly but note. Light whether professor investment change about fire. True might within however."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
