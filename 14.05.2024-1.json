@@ -1,0 +1,25 @@
+{
+    "name": "Angie Nelson",
+    "age": 40,
+    "address": {
+        "street": "Michael Place",
+        "city": "North Danielbury",
+        "state": "Idaho",
+        "zip": "37567"
+    },
+    "contact": {
+        "phone": "763.542.5090x9432",
+        "servicePhone": "800869567"
+    },
+    "birthday": "1985-24-04",
+    "ip": "169.149.207.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Agreement produce subject relate consider husband financial. Push apply a camera send make never put.",
+        "bio": "Determine break TV finally well decade. Bag young political budget. Green what feeling generation.\nIndicate every science by join dog rock size. And issue poor trouble."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
