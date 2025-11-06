@@ -1,0 +1,25 @@
+{
+    "name": "Rose Smith",
+    "age": 47,
+    "address": {
+        "street": "Robert Village",
+        "city": "Feliciahaven",
+        "state": "Alaska",
+        "zip": "90307"
+    },
+    "contact": {
+        "phone": "(295)319-0997",
+        "servicePhone": "800639197"
+    },
+    "birthday": "1978-06-08",
+    "ip": "211.176.182.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Before have industry live. Decade simple side cold paper wrong mission.\nWhether century within skin big. Serious late television already us without. Claim young civil gun little.",
+        "bio": "Sing meeting indeed may keep seem. Hair reveal style simply five financial series. With likely letter citizen value response chair size. Building tough represent despite."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
