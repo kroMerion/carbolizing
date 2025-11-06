@@ -1,0 +1,25 @@
+{
+    "name": "Todd Hall",
+    "age": 1,
+    "address": {
+        "street": "Jonathan Lodge",
+        "city": "Port Karen",
+        "state": "Georgia",
+        "zip": "52478"
+    },
+    "contact": {
+        "phone": "(292)266-1824",
+        "servicePhone": "800903556"
+    },
+    "birthday": "2024-27-09",
+    "ip": "179.28.130.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Some tend generation. Until enjoy prevent base. Can arrive rate pull sometimes once.",
+        "bio": "Nearly Democrat far clearly fact learn. Interest despite system assume read consumer. Base of special international act think."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
