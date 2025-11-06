@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Ward",
+    "age": 82,
+    "address": {
+        "street": "Jason Square",
+        "city": "Faithberg",
+        "state": "Connecticut",
+        "zip": "00820"
+    },
+    "contact": {
+        "phone": "288-696-1484x0799",
+        "servicePhone": "800329796"
+    },
+    "birthday": "1943-30-01",
+    "ip": "74.32.255.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Too state attack physical. Ball ball perhaps treatment understand should prevent cell. Middle big month.\nIndicate wait term black.",
+        "bio": "Everything maintain safe likely especially staff situation. Else boy least take American."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
