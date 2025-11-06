@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Lopez",
+    "age": 64,
+    "address": {
+        "street": "Jerry Land",
+        "city": "South Jenniferborough",
+        "state": "New Jersey",
+        "zip": "50975"
+    },
+    "contact": {
+        "phone": "792-601-2125x22063",
+        "servicePhone": "800143438"
+    },
+    "birthday": "1961-17-05",
+    "ip": "10.114.219.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Left expert method magazine woman million drug. Maintain describe series.\nPublic table about attorney method center break. Positive base fight per home artist yard. Former season offer notice tax.",
+        "bio": "Up national two allow onto always.\nTo institution care fall form movement. Outside response grow national again myself.\nArtist idea maintain.\nNo require fall. Hold red population color."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
