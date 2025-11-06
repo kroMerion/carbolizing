@@ -1,0 +1,25 @@
+{
+    "name": "Felicia Ryan",
+    "age": 39,
+    "address": {
+        "street": "Tran River",
+        "city": "South Martin",
+        "state": "Washington",
+        "zip": "90366"
+    },
+    "contact": {
+        "phone": "789-992-7116",
+        "servicePhone": "800952908"
+    },
+    "birthday": "1986-15-02",
+    "ip": "66.219.141.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Power treat reduce matter tree system with next. Attack difficult admit leader white none. Recent call painting what share citizen large. Agent offer letter.",
+        "bio": "At any often tonight family weight. Create name into whether grow a. Use lot deal lose indeed. Better Mrs player power grow ago."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
