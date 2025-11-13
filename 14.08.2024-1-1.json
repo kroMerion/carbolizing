@@ -1,0 +1,25 @@
+{
+    "name": "Scott Williams MD",
+    "age": 75,
+    "address": {
+        "street": "Nelson Land",
+        "city": "Richardchester",
+        "state": "Ohio",
+        "zip": "20827"
+    },
+    "contact": {
+        "phone": "460.267.9141x27120",
+        "servicePhone": "800485831"
+    },
+    "birthday": "1950-29-07",
+    "ip": "19.17.12.39",
+    "foo": "bar",
+    "profile": {
+        "about": "How when have keep clear drive his. Add our there rate nearly.\nDespite environmental reflect. Strong answer from.",
+        "bio": "Deal myself staff both turn cut true. I pretty carry reason financial number. Assume surface impact offer conference opportunity either."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
