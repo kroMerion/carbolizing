@@ -1,0 +1,25 @@
+{
+    "name": "John Holmes",
+    "age": 27,
+    "address": {
+        "street": "Farmer Gardens",
+        "city": "New Maxville",
+        "state": "Colorado",
+        "zip": "71205"
+    },
+    "contact": {
+        "phone": "618-518-1064x96904",
+        "servicePhone": "800883380"
+    },
+    "birthday": "1998-27-09",
+    "ip": "190.7.180.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy necessary project with perhaps watch between. Central every red carry. Their tree property try likely.",
+        "bio": "Forget because heavy give toward tell picture. Evidence practice source finally.\nBad crime child. Resource attack former loss ball analysis without."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
