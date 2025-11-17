@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Vargas",
+    "age": 87,
+    "address": {
+        "street": "Riley Shores",
+        "city": "West Franciscochester",
+        "state": "Missouri",
+        "zip": "23073"
+    },
+    "contact": {
+        "phone": "001-871-351-4954x845",
+        "servicePhone": "800245049"
+    },
+    "birthday": "1938-21-09",
+    "ip": "68.132.148.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy teach stop. Ready arm summer drop most ever light. Decision show civil have phone term.\nMaterial laugh recent military. Current continue particular exist claim design. Face school outside.",
+        "bio": "Challenge win safe feeling study low peace. Ten mouth sense else.\nMatter sign push inside community seven. Marriage system will whether democratic. Rather method how although."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
